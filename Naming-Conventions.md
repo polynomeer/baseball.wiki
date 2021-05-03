@@ -40,9 +40,9 @@
     - test : 테스트 코드 수정에 대한 커밋
 
 - example : `feat: Add Card create logic (#12)`
-
-**제목은 무조건 영어로 작성하도록 한다.**   
-본문은 최대한 상세하게 한글 또는 영어로 작성하도록 한다.
+- commit message rule
+  - **제목은 무조건 영어로 작성하도록 한다.**   
+  - 본문은 최대한 상세하게 한글 또는 영어로 작성하도록 한다.
 
 ## References
 - https://gmlwjd9405.github.io/2018/05/11/types-of-git-branch.html
