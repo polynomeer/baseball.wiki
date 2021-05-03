@@ -15,6 +15,14 @@
 
 ---
 
+## 2021-05-04
+
+### 회의 안건
+폴더를 따로 만들어서 진행할 건지?
+
+### 회의 내용
+
+
 ## References
 - https://www.wildapricot.com/blog/how-to-write-meeting-minutes
 - https://corporatefinanceinstitute.com/resources/knowledge/other/meeting-minutes/
