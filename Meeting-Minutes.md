@@ -7,7 +7,7 @@
 
 ### 회의 내용
 
-- 네이밍 규칙 : [Baseball Wiki]([[Naming Conventions]]) 참조
+- 네이밍 규칙 : [[Naming Conventions]] 참조
 - 이슈 관리 : FE와 BE별 이슈를 생성하고 브랜치 네임과 커밋 메시지에 활용
 - 브랜치 전략 :
   - FE와 BE 브랜치를 별도로 생성하여 진행하면서 rebase하면서 진행, 
