@@ -6,8 +6,15 @@ Welcome to the baseball wiki!
 
 ## Index
 
+### Design
 - [[DB Design]]
 - [[API Document]]
+
+### Rule
 - [[Branch Strategy]]
-- [[Development Log]]
 - [[Naming Conventions]]
+
+### Log
+- [[Development Log]]
+- [[Meeting Minutes]]
+- [[Retrospect]]
