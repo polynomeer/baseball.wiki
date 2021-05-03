@@ -41,8 +41,6 @@ GET /games/{game_id}
 
 ```
 
-- History의 create는 서버에서 모든 api가 호출될 때 마다 호출되도록 구현
-- History의 update/delete는 불가능하도록 구현
 ---
 
 ## References
