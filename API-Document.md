@@ -18,7 +18,40 @@ GET /main
 - Response
 
 ```json
-
+{
+   "game": [
+      {
+         "home": {
+            "teamName": "Captain",
+            "isPlaying": true
+         },
+         "away": {
+            "teamName": "Marvel",
+            "isPlaying": false
+         }
+      },
+      {
+         "home": {
+            "teamName": "Twins",
+            "isPlaying": true
+         },
+         "away": {
+            "teamName": "Tigers",
+            "isPlaying": false
+         }
+      },
+      {
+         "home": {
+            "teamName": "Rockets",
+            "isPlaying": true
+         },
+         "away": {
+            "teamName": "Dodgers",
+            "isPlaying": false
+         }
+      }
+   ]
+}
 ```
 
 ---
