@@ -9,7 +9,7 @@ Welcome to the baseball wiki!
 ## Index
 
 ### Design
-- [[DataBase Design]]
+- [[Database Design]]
 - [[API Document]]
 
 ### Rule
