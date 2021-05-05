@@ -1,10 +1,10 @@
-# DataBase Design
+# Database Design
 
-## DataBase ERD
+## Database ERD
 
 ![erd](https://user-images.githubusercontent.com/62940574/117166431-55a4dc00-ae01-11eb-8cc1-62209af4606e.png)
 
-## DataBase Schema
+## Database Schema
 
 ```sql
 SET @OLD_UNIQUE_CHECKS = @@UNIQUE_CHECKS, UNIQUE_CHECKS = 0;
