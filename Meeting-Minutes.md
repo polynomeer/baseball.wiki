@@ -36,6 +36,29 @@
                                                           \______/
 ```
 
+---
+
+## 2021-05-07
+
+### 회의 안건
+API 설계 변경
+
+### 회의 내용
+- Inning에 대한 정보(ball, strike, firstBase, secondBase, thirdBase)를 DB에 저장할 것인지
+  - Inning 테이블을 만들되, Inning별 점수만 기록하도록
+- position의 필요성과 투수 지정 방식
+  - position은 없애는 것으로 결정
+  - 투수는 타자중에서 한명 씩 지정하는 것으로 결정
+- 중계 영역의 정보를 DB에 저장할 것인지
+  - 미리 생성된 playing 테이블(=대시보드)에 선수의 상태만 변경하도록
+  - 선수번호, 선수이름, 타석(pa), 안타(hit), 아웃(out)만 보내도록
+  - ball, strike의 정보는 필요하다면 playing_log를 별도로 생성하여 관리(미정)
+
+### TODO
+[Backend]
+- Entity 및 DTO 작성
+- User테이블 설계 및 플레이어 팀 구분
+
 ## References
 - https://www.wildapricot.com/blog/how-to-write-meeting-minutes
 - https://corporatefinanceinstitute.com/resources/knowledge/other/meeting-minutes/
