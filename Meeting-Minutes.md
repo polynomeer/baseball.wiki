@@ -58,6 +58,7 @@ API 설계 변경
 [Backend]
 - Entity 및 DTO 작성
 - User테이블 설계 및 플레이어 팀 구분
+- 프론트 웹서버를 동작시킬 AWS EC2 인스턴스 생성
 
 ## References
 - https://www.wildapricot.com/blog/how-to-write-meeting-minutes
