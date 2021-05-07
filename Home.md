@@ -16,6 +16,8 @@ Welcome to the baseball wiki!
 
 ## Overview
 
+작업중인 문서는 [노션](https://www.notion.so/Team-12-d98d0602d88c4c0384d5f5430f2dcc6d)에서 관리하며, 결정된 사항은 wiki에 업로드합니다.
+
 ## Index
 
 ### Design
