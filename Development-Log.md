@@ -67,6 +67,7 @@
 - [x] CORS 이슈 `@CrossOrigin`으로 임시적인 해결
 - [x] `GET /games/{game_id}/scores` 응답 로직 구현
 - [x] `GET /games/{game_id}/squads` 응답 로직 구현
+- [x] `GET /games/{game_id}`에 대한 응답 데이터에서 player목록이 번호 순으로 정렬되도록 변경
 
 **Discussed Issue**
 - 현재 게임을 시작하고 다시 돌아갔다가 다시 들어오면 `inning` 테이블에 중복된 `game_id`가 쌓인다.
