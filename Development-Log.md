@@ -51,6 +51,8 @@
 - Aggregate Root를 `Game`과 `Team` 두 개로만 정하여 구현하는 데 어려움.
   - Aggregate Root를 총 4개로 우선 구현 -> `Game`, `Team`, `Inning`, `Playing`
 
+<img width="766" alt="2021-05-12_01-15-34" src="https://user-images.githubusercontent.com/62940574/117849987-d4958b00-b2bf-11eb-9b87-ffddfcff2f94.png">
+
 ## 2021-05-11 (화)
 
 ### 공통
