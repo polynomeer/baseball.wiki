@@ -60,6 +60,20 @@ API 설계 변경
 - User테이블 설계 및 플레이어 팀 구분
 - 프론트 웹서버를 동작시킬 AWS EC2 인스턴스 생성
 
+## 2021-05-11
+
+### 회의 안건
+API 변경
+
+### 회의 내용
+
+- `GET /games/{game_id}`에 대한 응답 데이터 변경
+   -> position 추가
+   -> 1번 선수는 무조건 투수, 나머지는 타자 (선수번호 별 정렬 필요)
+- Playing 테이블에도 position 칼럼 추가
+
+---
+
 ## References
 - https://www.wildapricot.com/blog/how-to-write-meeting-minutes
 - https://corporatefinanceinstitute.com/resources/knowledge/other/meeting-minutes/
