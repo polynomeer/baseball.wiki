@@ -35,3 +35,23 @@
   - `"[\"element1\", \"element2\", \"element3\"]"`와 같은 문자열로 변환 후 DB에 저장
   - 그냥 배열에 해당하는 별도의 테이블을 만들어서 저장 -> Inning 테이블을 별도로 관리하기로 결정
   - ???
+
+## 2021-05-07 (금)
+
+### 공통
+
+- [x] API 설계 변경
+
+### Frontend 
+
+### Backend
+
+- [x] 현재까지 완료한 내용 배포
+- [x] CORS 이슈 `@CrossOrigin`으로 임시적인 해결
+- [x] `GET /games/{game_id}/scores` 응답 로직 구현
+- [x] `GET /games/{game_id}/squads` 응답 로직 구현
+
+**Discussed Issue**
+- 현재 게임을 시작하고 다시 돌아갔다가 다시 들어오면 `inning` 테이블에 중복된 `game_id`가 쌓인다.
+- 게임 종료 시 `is_end` 칼럼의 값으로 소프트 딜리트 구현하는 것으로 결정.
+- `game` 테이블에 `is_playing` 칼럼은 삭제해야할 것 같다.
