@@ -36,7 +36,22 @@
   - 그냥 배열에 해당하는 별도의 테이블을 만들어서 저장 -> Inning 테이블을 별도로 관리하기로 결정
   - ???
 
-## 2021-05-07 (금)
+
+## 2021-05-10 (월)
+
+### 공통
+
+### Frontend 
+
+### Backend
+- [x] `GET /main` 응답 로직 구현
+- [x] `GET /games/{game_id}` 응답 로직 구현
+
+**Discussed Issue**
+- Aggregate Root를 `Game`과 `Team` 두 개로만 정하여 구현하는 데 어려움.
+  - Aggregate Root를 총 4개로 우선 구현 -> `Game`, `Team`, `Inning`, `Playing`
+
+## 2021-05-11 (화)
 
 ### 공통
 
